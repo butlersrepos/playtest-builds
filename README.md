@@ -7,7 +7,7 @@ The builds are unsigned, so the first launch needs one extra step. Each release 
 ## Games
 
 <!-- game:overwhelmed -->
-- **Overwhelmed**: [nightly-2026-11-13](https://github.com/butlersrepos/playtest-builds/releases/tag/overwhelmed-nightly-2026-11-13) · [Windows](https://github.com/butlersrepos/playtest-builds/releases/download/overwhelmed-nightly-2026-11-13/Overwhelmed-nightly-2026-11-13-windows.zip) · [macOS](https://github.com/butlersrepos/playtest-builds/releases/download/overwhelmed-nightly-2026-11-13/Overwhelmed-nightly-2026-11-13-mac.zip)
+- **Overwhelmed**: [nightly-2026-12-03](https://github.com/butlersrepos/playtest-builds/releases/tag/overwhelmed-nightly-2026-12-03) · [Windows](https://github.com/butlersrepos/playtest-builds/releases/download/overwhelmed-nightly-2026-12-03/Overwhelmed-nightly-2026-12-03-windows.zip) · [macOS](https://github.com/butlersrepos/playtest-builds/releases/download/overwhelmed-nightly-2026-12-03/Overwhelmed-nightly-2026-12-03-mac.zip)
 <!-- /game:overwhelmed -->
 
 <!-- game:horde-getaway -->
