@@ -11,7 +11,7 @@ The builds are unsigned, so the first launch needs one extra step. Each release 
 <!-- /game:overwhelmed -->
 
 <!-- game:horde-getaway -->
-- **Carpool of the Dead**: [daily-2026-12-28](https://github.com/butlersrepos/playtest-builds/releases/tag/horde-getaway-daily-2026-12-28-1a7b96) · [Windows](https://github.com/butlersrepos/playtest-builds/releases/download/horde-getaway-daily-2026-12-28-1a7b96/CarpoolOfTheDead-daily-2026-12-28-windows.zip) · [macOS](https://github.com/butlersrepos/playtest-builds/releases/download/horde-getaway-daily-2026-12-28-1a7b96/CarpoolOfTheDead-daily-2026-12-28-mac.zip) · [Linux](https://github.com/butlersrepos/playtest-builds/releases/download/horde-getaway-daily-2026-12-28-1a7b96/CarpoolOfTheDead-daily-2026-12-28-linux.zip) · [Play in browser](https://carpool-of-the-dead.pages.dev/)
+- **Carpool of the Dead**: [daily-2026-12-29](https://github.com/butlersrepos/playtest-builds/releases/tag/horde-getaway-daily-2026-12-29-65ba73) · [Windows](https://github.com/butlersrepos/playtest-builds/releases/download/horde-getaway-daily-2026-12-29-65ba73/CarpoolOfTheDead-daily-2026-12-29-windows.zip) · [macOS](https://github.com/butlersrepos/playtest-builds/releases/download/horde-getaway-daily-2026-12-29-65ba73/CarpoolOfTheDead-daily-2026-12-29-mac.zip) · [Linux](https://github.com/butlersrepos/playtest-builds/releases/download/horde-getaway-daily-2026-12-29-65ba73/CarpoolOfTheDead-daily-2026-12-29-linux.zip) · [Play in browser](https://carpool-of-the-dead.pages.dev/)
 <!-- /game:horde-getaway -->
 
 <!-- game:hotline-mordor -->
